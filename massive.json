@@ -1,0 +1,24 @@
+{
+  "users": [
+    {"id": 1, "name": "Amit", "friends": [2, 3, 5], "liked_pages": [101, 102]},
+    {"id": 2, "name": "Priya", "friends": [1, 4, 6], "liked_pages": [102, 103]},
+    {"id": 3, "name": "Rahul", "friends": [1, 4, 7], "liked_pages": [101, 104]},
+    {"id": 4, "name": "Sara", "friends": [2, 3, 8], "liked_pages": [104, 105]},
+    {"id": 5, "name": "Vikram", "friends": [1, 6, 9], "liked_pages": [106]},
+    {"id": 6, "name": "Neha", "friends": [2, 5, 10], "liked_pages": [103, 107]},
+    {"id": 7, "name": "Karan", "friends": [3, 10], "liked_pages": [104]},
+    {"id": 8, "name": "Anita", "friends": [4, 9], "liked_pages": [105, 106]},
+    {"id": 9, "name": "Rohan", "friends": [5, 8], "liked_pages": [106, 107]},
+    {"id": 10, "name": "Simran", "friends": [6, 7], "liked_pages": [107, 108]}
+  ],
+  "pages": [
+    {"id": 101, "name": "Python Developers"},
+    {"id": 102, "name": "Data Science Enthusiasts"},
+    {"id": 103, "name": "Machine Learning Community"},
+    {"id": 104, "name": "AI & ML Hub"},
+    {"id": 105, "name": "Web Developers Group"},
+    {"id": 106, "name": "Cybersecurity Circle"},
+    {"id": 107, "name": "Cloud Computing Fans"},
+    {"id": 108, "name": "Big Data Analytics"}
+  ]
+}
